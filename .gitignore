@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# regenerable in ~1 min via scripts/build_dataset.py -- keep manifest.json only
+artifacts/data/*.npz
+artifacts/data/pcap_sample/
+
+# regenerable via scripts/run_experiments.py -- keep the small *.json results,
+# drop the checkpoints and training curves
+artifacts/runs/**/*.pt
+artifacts/runs/**/history.json
+artifacts/runs/**/*.log
+
+artifacts/figs/*.png
+*.onnx
+*.pcap
+.DS_Store
