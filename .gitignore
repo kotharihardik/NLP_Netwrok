@@ -2,18 +2,31 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 *.egg-info/
-
-# regenerable in ~1 min via scripts/build_dataset.py -- keep manifest.json only
-artifacts/data/*.npz
-artifacts/data/pcap_sample/
-
-# regenerable via scripts/run_experiments.py -- keep the small *.json results,
-# drop the checkpoints and training curves
-artifacts/runs/**/*.pt
-artifacts/runs/**/history.json
-artifacts/runs/**/*.log
-
-artifacts/figs/*.png
-*.onnx
-*.pcap
 .DS_Store
+*.onnx
+
+# Run outputs: keep the small JSON evidence (summary, history, evaluation,
+# ablation tables); drop checkpoints, prediction dumps and raw logs -- all
+# regenerable with scripts/run_all.sh.
+artifacts/runs/**/*.pt
+artifacts/runs/**/*.npz
+artifacts/runs/**/*.log
+artifacts/figs/*.log
+artifacts/legacy_runs/**/*.pt
+
+# Real-traffic corpora: downloaded, never committed.
+# See artifacts/real/DOWNLOAD_INSTRUCTIONS.md to rebuild every one of them.
+artifacts/real/*.zip
+artifacts/real/*.tar.gz
+artifacts/real/*.csv.gz
+artifacts/real/*.npz
+artifacts/real/*.padded*/
+/flows-*.csv.gz
+/flows-*.csv
+/stats-*.json
+
+# local archive of removed code + pre-refactor backup (not part of the project)
+.backup/
+
+# scratch notes to self, not part of the project
+temp.txt
