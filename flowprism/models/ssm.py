@@ -7,8 +7,8 @@ Why this and not attention, in the order the reasons actually matter:
     step to the measured inter-arrival gap makes the state decay by exactly as
     much real time as elapsed.  Every other architecture flattens the sequence
     and passes the gap in as one more input channel, which is a strictly weaker
-    way to say the same thing.  `models/ablation.py` turns this off so the claim
-    can be measured rather than asserted.
+    way to say the same thing.  `use_measured_dt=False` (`--measured-dt 0`)
+    turns this off so the claim is measured rather than asserted.
 
 2.  The poles are complex, not real.  Almost every signature here is *periodic*
     -- a 60 fps cloud-gaming frame clock, a 90 Hz XR frame clock, a 30 Hz game
@@ -77,11 +77,14 @@ class S4D(nn.Module):
                  dt_min: float = 2e-5, dt_max: float = 8.0,
                  tau_min_s: float = 0.008, tau_max_s: float = 12.0,
                  f_min_hz: float = 0.016, f_max_hz: float = 80.0,
-                 use_measured_dt: bool = True):
+                 use_measured_dt: bool = True, discretization: str = "zoh"):
         super().__init__()
         self.H, self.N = d_model, d_state
         self.dt_min, self.dt_max = dt_min, dt_max
         self.use_measured_dt = use_measured_dt
+        if discretization not in ("zoh", "impulse"):
+            raise ValueError(discretization)
+        self.discretization = discretization
 
         # Poles spread log-uniformly over physically meaningful time constants
         # and frequencies, rather than the generic S4D-Lin initialisation: 8 ms
@@ -118,13 +121,28 @@ class S4D(nn.Module):
         return d.clamp(self.dt_min, self.dt_max)
 
     def _discretise(self, dtc):
-        """ZOH: Abar = exp(A dt), Bbar = (Abar - 1) / A  (with B == 1)."""
+        """Abar = exp(A dt) in both modes.  Bbar differs:
+
+        zoh      Bbar = (Abar - 1) / A  ~= dt for small dt.  Zero-order hold
+                 assumes the input is a signal HELD constant over the step, so
+                 its weight grows with the step.  Right for sampled signals.
+        impulse  Bbar = 1.  Impulse invariance: each packet is an instantaneous
+                 event, so the state first decays for the elapsed dt, then
+                 takes the packet at full weight -- the exact solution of the
+                 continuous system driven by Dirac impulses at the arrival
+                 times.  Under ZOH a packet that arrives 0 ms after its
+                 predecessor gets weight ~dt_min = 2e-5, i.e. is nearly
+                 invisible; on CESNET's millisecond clock that is ~half of
+                 all packets.
+        """
         re = -torch.exp(self.log_neg_re)                      # (H, N), < 0 => stable
         im = self.im
         dt = dtc.unsqueeze(-1)                                # (B, L, H, 1)
         ang = im.view(1, 1, self.H, self.N) * dt
         mag = torch.exp(re.view(1, 1, self.H, self.N) * dt)
         dA_re, dA_im = mag * torch.cos(ang), mag * torch.sin(ang)
+        if self.discretization == "impulse":
+            return dA_re, dA_im, torch.ones_like(dA_re), torch.zeros_like(dA_im)
         dB_re, dB_im = _cdiv(dA_re - 1.0, dA_im,
                              re.view(1, 1, self.H, self.N).expand_as(dA_re),
                              im.view(1, 1, self.H, self.N).expand_as(dA_im))
