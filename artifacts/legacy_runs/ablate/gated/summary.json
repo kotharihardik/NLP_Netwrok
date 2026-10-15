@@ -1,0 +1,97 @@
+{
+  "data": "artifacts/real/flows_cesnet_2day.npz",
+  "real": true,
+  "split": "temporal",
+  "n_classes": 17,
+  "epochs": 10,
+  "batches": 250,
+  "max_len": 30,
+  "batch_size": 255,
+  "ce_weight": 1.0,
+  "balanced_sampler": true,
+  "n_stats": 42,
+  "label_field": "app",
+  "mixer": "ssm",
+  "fusion": "gated",
+  "queue_size": 0,
+  "cb_beta": 0.0,
+  "label_smoothing": 0.0,
+  "aux_weight": 0.0,
+  "grl_lambda": 0.0,
+  "domain_field": "hour",
+  "flows_seen_per_epoch": 63750,
+  "elapsed_s": 2297.7,
+  "best_val_acc": 0.6512500047683716,
+  "test_acc": 0.6707764267921448,
+  "n_params": 393555,
+  "per_class": {
+    "Advertising": {
+      "n": 19098,
+      "acc": 0.6149858832359314
+    },
+    "Analytics & Telemetry": {
+      "n": 7220,
+      "acc": 0.7124653458595276
+    },
+    "Antivirus": {
+      "n": 6640,
+      "acc": 0.953162670135498
+    },
+    "Authentication services": {
+      "n": 12556,
+      "acc": 0.6799139976501465
+    },
+    "Blogs & News": {
+      "n": 3660,
+      "acc": 0.5587431788444519
+    },
+    "E-commerce": {
+      "n": 7850,
+      "acc": 0.6210191249847412
+    },
+    "File sharing": {
+      "n": 18693,
+      "acc": 0.8679719567298889
+    },
+    "Games": {
+      "n": 11612,
+      "acc": 0.6799001097679138
+    },
+    "Information systems": {
+      "n": 2281,
+      "acc": 0.6295484304428101
+    },
+    "Instant messaging": {
+      "n": 13306,
+      "acc": 0.7501127123832703
+    },
+    "Mail": {
+      "n": 737,
+      "acc": 0.9945725798606873
+    },
+    "Music": {
+      "n": 8207,
+      "acc": 0.9448032379150391
+    },
+    "Other services and APIs": {
+      "n": 56064,
+      "acc": 0.5633026361465454
+    },
+    "Search": {
+      "n": 6417,
+      "acc": 0.883122980594635
+    },
+    "Social": {
+      "n": 27298,
+      "acc": 0.8651183247566223
+    },
+    "Streaming media": {
+      "n": 41491,
+      "acc": 0.4685594439506531
+    },
+    "Videoconferencing": {
+      "n": 437,
+      "acc": 0.8581235408782959
+    }
+  }
+}

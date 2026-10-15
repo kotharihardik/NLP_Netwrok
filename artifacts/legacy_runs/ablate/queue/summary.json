@@ -1,0 +1,102 @@
+{
+  "data": "artifacts/real/flows_cesnet_2day.npz",
+  "real": true,
+  "split": "temporal",
+  "n_classes": 17,
+  "epochs": 10,
+  "batches": 250,
+  "max_len": 30,
+  "batch_size": 255,
+  "ce_weight": 1.0,
+  "balanced_sampler": true,
+  "n_stats": 42,
+  "label_field": "app",
+  "mixer": "ssm",
+  "fusion": "concat",
+  "queue_size": 8192,
+  "cb_beta": 0.0,
+  "label_smoothing": 0.0,
+  "aux_weight": 0.0,
+  "grl_lambda": 0.0,
+  "domain_field": "hour",
+  "head_type": "linear",
+  "init_from": "",
+  "ema_decay": 0.0,
+  "uncertainty_weighting": false,
+  "distill_weight": 0.0,
+  "flows_seen_per_epoch": 63750,
+  "elapsed_s": 2349.7,
+  "best_val_acc": 0.6508749723434448,
+  "test_acc": 0.6753624081611633,
+  "n_params": 318929,
+  "per_class": {
+    "Advertising": {
+      "n": 19098,
+      "acc": 0.5966593623161316
+    },
+    "Analytics & Telemetry": {
+      "n": 7220,
+      "acc": 0.7314404249191284
+    },
+    "Antivirus": {
+      "n": 6640,
+      "acc": 0.9515060186386108
+    },
+    "Authentication services": {
+      "n": 12556,
+      "acc": 0.6932144165039062
+    },
+    "Blogs & News": {
+      "n": 3660,
+      "acc": 0.5688524842262268
+    },
+    "E-commerce": {
+      "n": 7850,
+      "acc": 0.6149044632911682
+    },
+    "File sharing": {
+      "n": 18693,
+      "acc": 0.8816669583320618
+    },
+    "Games": {
+      "n": 11612,
+      "acc": 0.7065966129302979
+    },
+    "Information systems": {
+      "n": 2281,
+      "acc": 0.6238492131233215
+    },
+    "Instant messaging": {
+      "n": 13306,
+      "acc": 0.7810010313987732
+    },
+    "Mail": {
+      "n": 737,
+      "acc": 0.9959294199943542
+    },
+    "Music": {
+      "n": 8207,
+      "acc": 0.9539417624473572
+    },
+    "Other services and APIs": {
+      "n": 56064,
+      "acc": 0.569723904132843
+    },
+    "Search": {
+      "n": 6417,
+      "acc": 0.8846813440322876
+    },
+    "Social": {
+      "n": 27298,
+      "acc": 0.8677192330360413
+    },
+    "Streaming media": {
+      "n": 41491,
+      "acc": 0.46171459555625916
+    },
+    "Videoconferencing": {
+      "n": 437,
+      "acc": 0.8306636214256287
+    }
+  }
+}

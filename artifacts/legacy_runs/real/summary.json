@@ -1,0 +1,95 @@
+{
+  "data": "artifacts/real/flows_real.npz",
+  "real": true,
+  "split": "temporal",
+  "n_classes": 20,
+  "epochs": 15,
+  "batches": 80,
+  "max_len": 30,
+  "elapsed_s": 2691.2,
+  "best_val_acc": 0.2245030254125595,
+  "test_acc": 0.2143474519252777,
+  "n_params": 147476,
+  "per_class": {
+    "default-background": {
+      "n": 254,
+      "acc": 0.0
+    },
+    "discord": {
+      "n": 340,
+      "acc": 0.6499999761581421
+    },
+    "dns-doh": {
+      "n": 163,
+      "acc": 0.34355828166007996
+    },
+    "facebook-graph": {
+      "n": 164,
+      "acc": 0.26829269528388977
+    },
+    "facebook-media": {
+      "n": 127,
+      "acc": 0.031496062874794006
+    },
+    "facebook-web": {
+      "n": 88,
+      "acc": 0.1818181872367859
+    },
+    "google-ads": {
+      "n": 236,
+      "acc": 0.012711863964796066
+    },
+    "google-authentication": {
+      "n": 65,
+      "acc": 0.03076923079788685
+    },
+    "google-background": {
+      "n": 223,
+      "acc": 0.008968610316514969
+    },
+    "google-fonts": {
+      "n": 160,
+      "acc": 0.11874999850988388
+    },
+    "google-gstatic": {
+      "n": 294,
+      "acc": 0.581632673740387
+    },
+    "google-play": {
+      "n": 368,
+      "acc": 0.1195652186870575
+    },
+    "google-safebrowsing": {
+      "n": 181,
+      "acc": 0.18232044577598572
+    },
+    "google-services": {
+      "n": 415,
+      "acc": 0.13012048602104187
+    },
+    "google-translate": {
+      "n": 73,
+      "acc": 0.0
+    },
+    "google-usercontent": {
+      "n": 121,
+      "acc": 0.5206611752510071
+    },
+    "google-www": {
+      "n": 363,
+      "acc": 0.0
+    },
+    "instagram": {
+      "n": 257,
+      "acc": 0.15175096690654755
+    },
+    "spotify": {
+      "n": 314,
+      "acc": 0.6847133636474609
+    },
+    "youtube": {
+      "n": 422,
+      "acc": 0.014218009077012539
+    }
+  }
+}

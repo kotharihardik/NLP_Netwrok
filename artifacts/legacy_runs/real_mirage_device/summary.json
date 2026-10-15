@@ -1,0 +1,95 @@
+{
+  "data": "artifacts/real/flows_mirage.npz",
+  "real": true,
+  "split": "device",
+  "n_classes": 20,
+  "epochs": 30,
+  "batches": 150,
+  "max_len": 32,
+  "elapsed_s": 6042.1,
+  "best_val_acc": 0.42847466468811035,
+  "test_acc": 0.3738933503627777,
+  "n_params": 147476,
+  "per_class": {
+    "air.com.hypah.io.slither": {
+      "n": 1579,
+      "acc": 0.5186827182769775
+    },
+    "com.accuweather.android": {
+      "n": 4001,
+      "acc": 0.49337664246559143
+    },
+    "com.android.vending": {
+      "n": 1205,
+      "acc": 0.5676348805427551
+    },
+    "com.contextlogic.wish": {
+      "n": 2819,
+      "acc": 0.24866974353790283
+    },
+    "com.dropbox.android": {
+      "n": 2440,
+      "acc": 0.49754098057746887
+    },
+    "com.duolingo": {
+      "n": 3851,
+      "acc": 0.13658790290355682
+    },
+    "com.facebook.katana": {
+      "n": 2221,
+      "acc": 0.12291760742664337
+    },
+    "com.facebook.orca": {
+      "n": 1092,
+      "acc": 0.4065934121608734
+    },
+    "com.google.android.youtube": {
+      "n": 2522,
+      "acc": 0.4206978678703308
+    },
+    "com.iconology.comics": {
+      "n": 2748,
+      "acc": 0.5320233106613159
+    },
+    "com.joelapenna.foursquared": {
+      "n": 3414,
+      "acc": 0.12946690618991852
+    },
+    "com.pinterest": {
+      "n": 2123,
+      "acc": 0.17098446190357208
+    },
+    "com.spotify.music": {
+      "n": 3715,
+      "acc": 0.5125167965888977
+    },
+    "com.trello": {
+      "n": 1306,
+      "acc": 0.3162327706813812
+    },
+    "com.tripadvisor.tripadvisor": {
+      "n": 1252,
+      "acc": 0.146166130900383
+    },
+    "com.twitter.android": {
+      "n": 2231,
+      "acc": 0.05647691711783409
+    },
+    "com.viber.voip": {
+      "n": 988,
+      "acc": 0.1072874516248703
+    },
+    "com.waze": {
+      "n": 5278,
+      "acc": 0.8450170755386353
+    },
+    "de.motain.iliga": {
+      "n": 5116,
+      "acc": 0.313330739736557
+    },
+    "it.subito": {
+      "n": 3526,
+      "acc": 0.34543392062187195
+    }
+  }
+}

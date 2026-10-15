@@ -1,0 +1,23 @@
+/Users/hardikkothari/Movies/Project/NLP_Netwrok/flowprism/train/loop.py:138: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  agg["loss"] += float(loss); agg["sup"] += float(sup)
+[artifacts/runs/real] REAL data | 20 classes | split=temporal
+  train=21597 val=4628 test=4628
+  temporal: test flows occur strictly later than training flows
+  ep00 loss=3.594 sup=2.696 ce=2.993 | val kNN-proto acc=0.225 align=0.620 unif=-1.091 [57s]
+  ep01 loss=3.606 sup=2.712 ce=2.981 | val kNN-proto acc=0.203 align=0.123 unif=-0.257 [117s]
+  ep02 loss=3.589 sup=2.706 ce=2.941 | val kNN-proto acc=0.156 align=0.338 unif=-0.337 [175s]
+  ep03 loss=3.584 sup=2.708 ce=2.917 | val kNN-proto acc=0.202 align=0.390 unif=-0.499 [233s]
+  ep04 loss=3.316 sup=2.487 ce=2.762 | val kNN-proto acc=0.172 align=0.372 unif=-0.493 [293s]
+  ep05 loss=3.236 sup=2.450 ce=2.621 | val kNN-proto acc=0.139 align=0.446 unif=-0.524 [351s]
+  ep06 loss=3.158 sup=2.391 ce=2.555 | val kNN-proto acc=0.199 align=0.374 unif=-0.950 [411s]
+  ep07 loss=3.097 sup=2.345 ce=2.504 | val kNN-proto acc=0.190 align=0.632 unif=-1.173 [469s]
+  ep08 loss=3.102 sup=2.358 ce=2.480 | val kNN-proto acc=0.184 align=0.389 unif=-1.021 [528s]
+  ep09 loss=2.999 sup=2.268 ce=2.437 | val kNN-proto acc=0.175 align=0.690 unif=-1.314 [585s]
+  ep10 loss=2.967 sup=2.253 ce=2.380 | val kNN-proto acc=0.185 align=0.654 unif=-1.280 [641s]
+  ep11 loss=2.944 sup=2.234 ce=2.367 | val kNN-proto acc=0.190 align=0.634 unif=-1.289 [693s]
+  ep12 loss=2.962 sup=2.258 ce=2.345 | val kNN-proto acc=0.205 align=0.626 unif=-1.306 [746s]
+  ep13 loss=2.917 sup=2.213 ce=2.348 | val kNN-proto acc=0.201 align=0.552 unif=-1.245 [808s]
+  ep14 loss=2.856 sup=2.161 ce=2.316 | val kNN-proto acc=0.202 align=0.565 unif=-1.257 [2690s]
+
+[artifacts/runs/real] TEST accuracy on REAL traffic = 0.2143  (2691s)

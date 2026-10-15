@@ -1,0 +1,22 @@
+{
+  "run": "artifacts/runs/real_mirage_device",
+  "n_probed": 20000,
+  "device": {
+    "accuracy": 0.58405,
+    "chance": 0.52545,
+    "n": 20000,
+    "above_chance": 0.058599999999999985
+  },
+  "hour": {
+    "accuracy": 0.18315,
+    "chance": 0.1647,
+    "n": 20000,
+    "above_chance": 0.018449999999999994
+  },
+  "app_control": {
+    "accuracy": 0.43765,
+    "chance": 0.1022,
+    "n": 20000,
+    "above_chance": 0.33544999999999997
+  }
+}

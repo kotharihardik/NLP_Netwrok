@@ -1,0 +1,52 @@
+[
+  {
+    "features": "stats",
+    "split": "purged: train=1,130,228 val=232,360 test=238,418 dropped=22,771  (whole-lifetime containment, 15 min embargo at each cut)",
+    "n_train_used": 300000,
+    "n_features": 42,
+    "acc": 0.6972837621320538,
+    "macro_f1": 0.6108444796492714,
+    "iters": 32,
+    "seconds": 24.3
+  },
+  {
+    "features": "stats+seq",
+    "split": "purged: train=1,130,228 val=232,360 test=238,418 dropped=22,771  (whole-lifetime containment, 15 min embargo at each cut)",
+    "n_train_used": 300000,
+    "n_features": 102,
+    "acc": 0.7928470165843183,
+    "macro_f1": 0.7147364136624385,
+    "iters": 31,
+    "seconds": 40.0
+  },
+  {
+    "features": "stats",
+    "split": "random: train=1,136,643 val=243,567 test=243,567  (i.i.d. -- optimistic, for comparison)",
+    "n_train_used": 300000,
+    "n_features": 42,
+    "acc": 0.744103265220658,
+    "macro_f1": 0.6693290321885436,
+    "iters": 32,
+    "seconds": 26.3
+  },
+  {
+    "features": "stats",
+    "split": "temporal: train=1,136,644 val=243,566 test=243,567  (test flows start strictly after every training flow)",
+    "n_train_used": 300000,
+    "n_features": 42,
+    "acc": 0.7069882209002041,
+    "macro_f1": 0.6221355576161207,
+    "iters": 39,
+    "seconds": 32.4
+  },
+  {
+    "features": "stats",
+    "split": "purged: train=1,111,951 val=198,860 test=223,647 dropped=89,319  (whole-lifetime containment, 60 min embargo at each cut)",
+    "n_train_used": 300000,
+    "n_features": 42,
+    "acc": 0.6977916090982664,
+    "macro_f1": 0.6133243224590323,
+    "iters": 31,
+    "seconds": 26.7
+  }
+]

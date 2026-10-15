@@ -1,0 +1,555 @@
+{
+  "run": "artifacts/runs/cesnet/main",
+  "split": "purged: train=1,130,228 val=232,360 test=238,418 dropped=22,771  (whole-lifetime containment, 15 min embargo at each cut)",
+  "classes": [
+    "Advertising",
+    "Analytics & Telemetry",
+    "Antivirus",
+    "Authentication services",
+    "Blogs & News",
+    "E-commerce",
+    "File sharing",
+    "Games",
+    "Information systems",
+    "Instant messaging",
+    "Mail",
+    "Music",
+    "Other services and APIs",
+    "Search",
+    "Social",
+    "Streaming media",
+    "Videoconferencing"
+  ],
+  "head": {
+    "acc": {
+      "value": 0.8300044459730389,
+      "lo": 0.8284777156087209,
+      "hi": 0.8314517989413551
+    },
+    "macro_f1": {
+      "value": 0.7656369289037626,
+      "lo": 0.7628777719521121,
+      "hi": 0.7685747949871253
+    }
+  },
+  "per_class": {
+    "Advertising": {
+      "n": 18710,
+      "recall": 0.8451630144307857,
+      "precision": 0.7181525046550706
+    },
+    "Analytics & Telemetry": {
+      "n": 7082,
+      "recall": 0.8664219147133578,
+      "precision": 0.6814749000444247
+    },
+    "Antivirus": {
+      "n": 6525,
+      "recall": 0.97272030651341,
+      "precision": 0.836231884057971
+    },
+    "Authentication services": {
+      "n": 12289,
+      "recall": 0.8272438766376434,
+      "precision": 0.7289022728902272
+    },
+    "Blogs & News": {
+      "n": 3570,
+      "recall": 0.7798319327731092,
+      "precision": 0.54524089306698
+    },
+    "E-commerce": {
+      "n": 7663,
+      "recall": 0.7605376484405585,
+      "precision": 0.7885265863888513
+    },
+    "File sharing": {
+      "n": 18304,
+      "recall": 0.9130244755244755,
+      "precision": 0.8921155180697166
+    },
+    "Games": {
+      "n": 11298,
+      "recall": 0.8383784740662064,
+      "precision": 0.9078014184397163
+    },
+    "Information systems": {
+      "n": 2170,
+      "recall": 0.7105990783410139,
+      "precision": 0.5225347339884785
+    },
+    "Instant messaging": {
+      "n": 12950,
+      "recall": 0.9144401544401545,
+      "precision": 0.8920527306967985
+    },
+    "Mail": {
+      "n": 714,
+      "recall": 0.9859943977591037,
+      "precision": 0.455663430420712
+    },
+    "Music": {
+      "n": 8055,
+      "recall": 0.9479826194909994,
+      "precision": 0.8298196044338187
+    },
+    "Other services and APIs": {
+      "n": 54895,
+      "recall": 0.7795063302668731,
+      "precision": 0.9545170644657596
+    },
+    "Search": {
+      "n": 6295,
+      "recall": 0.9021445591739475,
+      "precision": 0.5037700700789497
+    },
+    "Social": {
+      "n": 26890,
+      "recall": 0.9290070658237263,
+      "precision": 0.9255307324663777
+    },
+    "Streaming media": {
+      "n": 40579,
+      "recall": 0.71707040587496,
+      "precision": 0.8916467487896059
+    },
+    "Videoconferencing": {
+      "n": 429,
+      "recall": 0.8321678321678322,
+      "precision": 0.2391158740790355
+    }
+  },
+  "prior_correction": {
+    "val_sweep": [
+      {
+        "tau": 0.0,
+        "acc": 0.8217636426235152,
+        "macro_f1": 0.7825613963529632
+      },
+      {
+        "tau": 0.1,
+        "acc": 0.8268850060251334,
+        "macro_f1": 0.7906951103445413
+      },
+      {
+        "tau": 0.2,
+        "acc": 0.8319202960922706,
+        "macro_f1": 0.7986282152856201
+      },
+      {
+        "tau": 0.30000000000000004,
+        "acc": 0.8360733344809778,
+        "macro_f1": 0.806138386693262
+      },
+      {
+        "tau": 0.4,
+        "acc": 0.8395722155276295,
+        "macro_f1": 0.812659917714309
+      },
+      {
+        "tau": 0.5,
+        "acc": 0.8427569289034257,
+        "macro_f1": 0.8182283083961776
+      },
+      {
+        "tau": 0.6000000000000001,
+        "acc": 0.8459072129454295,
+        "macro_f1": 0.8242028571578087
+      },
+      {
+        "tau": 0.7000000000000001,
+        "acc": 0.8488380099845068,
+        "macro_f1": 0.8289650663977098
+      },
+      {
+        "tau": 0.8,
+        "acc": 0.8509468066792908,
+        "macro_f1": 0.8329995413872917
+      },
+      {
+        "tau": 0.9,
+        "acc": 0.8522120846961612,
+        "macro_f1": 0.8352875580718275
+      },
+      {
+        "tau": 1.0,
+        "acc": 0.8527500430366672,
+        "macro_f1": 0.8358358432390753
+      },
+      {
+        "tau": 1.1,
+        "acc": 0.8522852470304699,
+        "macro_f1": 0.8350557128654524
+      },
+      {
+        "tau": 1.2000000000000002,
+        "acc": 0.8510974350146324,
+        "macro_f1": 0.8322279108835187
+      },
+      {
+        "tau": 1.3,
+        "acc": 0.8487863659838182,
+        "macro_f1": 0.8233443985688581
+      },
+      {
+        "tau": 1.4000000000000001,
+        "acc": 0.8450163539335513,
+        "macro_f1": 0.8088331718837335
+      },
+      {
+        "tau": 1.5,
+        "acc": 0.8406997762093303,
+        "macro_f1": 0.7902783326540018
+      }
+    ],
+    "tau_for_acc": 1.0,
+    "tau_for_macro_f1": 1.0,
+    "test": {
+      "tau=0": {
+        "acc": 0.8300044459730389,
+        "macro_f1": 0.7656369289037626
+      },
+      "tau=1": {
+        "acc": 0.8563195731865882,
+        "macro_f1": 0.8228174877051949
+      }
+    }
+  },
+  "embedding": {
+    "prototype_acc": 0.802061924854667,
+    "prototype_macro_f1": 0.7339214929194311,
+    "knn10_acc": 0.8572549052504425,
+    "knn10_macro_f1": 0.8188415344462843
+  },
+  "geometry": {
+    "intra_class_cos": 0.7905919306418475,
+    "inter_class_cos": 0.025675006210803986,
+    "alignment": 0.9096119403839111,
+    "uniformity": -2.7791614532470703
+  },
+  "calibration": {
+    "temperature": 1.130801967021553,
+    "ece_raw": 0.03075493721209063,
+    "ece_scaled": 0.014991710737410995,
+    "reliability": [
+      {
+        "bin": 0.1,
+        "n": 123,
+        "confidence": 0.1853424310684204,
+        "accuracy": 0.1951219512195122
+      },
+      {
+        "bin": 0.2,
+        "n": 2258,
+        "confidence": 0.2634528577327728,
+        "accuracy": 0.18777679362267494
+      },
+      {
+        "bin": 0.3,
+        "n": 7311,
+        "confidence": 0.35803544521331787,
+        "accuracy": 0.32977704828340854
+      },
+      {
+        "bin": 0.4,
+        "n": 14459,
+        "confidence": 0.45434120297431946,
+        "accuracy": 0.4465730686769486
+      },
+      {
+        "bin": 0.5,
+        "n": 16179,
+        "confidence": 0.5477747917175293,
+        "accuracy": 0.5266703751776994
+      },
+      {
+        "bin": 0.6,
+        "n": 14626,
+        "confidence": 0.6502464413642883,
+        "accuracy": 0.6106932859291673
+      },
+      {
+        "bin": 0.7,
+        "n": 17571,
+        "confidence": 0.7520583271980286,
+        "accuracy": 0.7187411075066872
+      },
+      {
+        "bin": 0.8,
+        "n": 27276,
+        "confidence": 0.8558095097541809,
+        "accuracy": 0.8363763015104854
+      },
+      {
+        "bin": 0.9,
+        "n": 138615,
+        "confidence": 0.9697622656822205,
+        "accuracy": 0.9788046026764781
+      }
+    ]
+  },
+  "conformal": {
+    "alpha=0.1": {
+      "lac": {
+        "coverage": 0.9046003238010553,
+        "mean_size": 1.2967728946639936,
+        "singleton_rate": 0.7558531654489175,
+        "empty_rate": 4.194314187687171e-06,
+        "worst_class_coverage": 0.8165898617511521,
+        "per_class": {
+          "Advertising": 0.9208444681988242,
+          "Analytics & Telemetry": 0.9234679469076532,
+          "Antivirus": 0.9880459770114942,
+          "Authentication services": 0.8934006021645374,
+          "Blogs & News": 0.857703081232493,
+          "E-commerce": 0.840923920135717,
+          "File sharing": 0.9439466783216783,
+          "Games": 0.9090104443264294,
+          "Information systems": 0.8165898617511521,
+          "Instant messaging": 0.9678764478764479,
+          "Mail": 0.9971988795518207,
+          "Music": 0.9774053382991931,
+          "Other services and APIs": 0.8602240641224155,
+          "Search": 0.9536139793486894,
+          "Social": 0.9709557456303458,
+          "Streaming media": 0.8580053722368712,
+          "Videoconferencing": 0.8904428904428905
+        }
+      },
+      "aps": {
+        "coverage": 0.9036188542811365,
+        "mean_size": 1.7018345930256944,
+        "singleton_rate": 0.5982098667046951,
+        "empty_rate": 0.038138898908639446,
+        "worst_class_coverage": 0.8321678321678322,
+        "per_class": {
+          "Advertising": 0.9290753607696419,
+          "Analytics & Telemetry": 0.9005930528099407,
+          "Antivirus": 0.9124904214559387,
+          "Authentication services": 0.9082105948409146,
+          "Blogs & News": 0.8873949579831932,
+          "E-commerce": 0.8788986036800209,
+          "File sharing": 0.9054851398601399,
+          "Games": 0.9021065675340768,
+          "Information systems": 0.8612903225806452,
+          "Instant messaging": 0.9323552123552123,
+          "Mail": 0.9369747899159664,
+          "Music": 0.9271260086902545,
+          "Other services and APIs": 0.8709718553602331,
+          "Search": 0.9440826052422557,
+          "Social": 0.9202305689847528,
+          "Streaming media": 0.9107420094137362,
+          "Videoconferencing": 0.8321678321678322
+        }
+      },
+      "classwise": {
+        "coverage": 0.899374208323197,
+        "mean_size": 1.227327634658457,
+        "singleton_rate": 0.7859473697455729,
+        "empty_rate": 0.010242515246332072,
+        "worst_class_coverage": 0.7571428571428571,
+        "per_class": {
+          "Advertising": 0.867076429716729,
+          "Analytics & Telemetry": 0.8808246258119176,
+          "Antivirus": 0.9022222222222223,
+          "Authentication services": 0.8780209943852225,
+          "Blogs & News": 0.8019607843137255,
+          "E-commerce": 0.8702857888555396,
+          "File sharing": 0.8825939685314685,
+          "Games": 0.8948486457780138,
+          "Information systems": 0.7571428571428571,
+          "Instant messaging": 0.9255598455598456,
+          "Mail": 0.9145658263305322,
+          "Music": 0.873618870266915,
+          "Other services and APIs": 0.9291920939976318,
+          "Search": 0.8994440031771247,
+          "Social": 0.9253997768687244,
+          "Streaming media": 0.89267847901624,
+          "Videoconferencing": 0.9207459207459208
+        }
+      }
+    },
+    "alpha=0.05": {
+      "lac": {
+        "coverage": 0.9548943452256121,
+        "mean_size": 1.8158444412754071,
+        "singleton_rate": 0.5739918965849894,
+        "empty_rate": 0.0,
+        "worst_class_coverage": 0.8981566820276498,
+        "per_class": {
+          "Advertising": 0.965847140566542,
+          "Analytics & Telemetry": 0.9457780288054222,
+          "Antivirus": 0.994176245210728,
+          "Authentication services": 0.9520709577671088,
+          "Blogs & News": 0.9176470588235294,
+          "E-commerce": 0.9163512984470834,
+          "File sharing": 0.9691324300699301,
+          "Games": 0.9615861214374225,
+          "Information systems": 0.8981566820276498,
+          "Instant messaging": 0.9871042471042472,
+          "Mail": 0.9985994397759104,
+          "Music": 0.9921787709497206,
+          "Other services and APIs": 0.927406867656435,
+          "Search": 0.9779189833200953,
+          "Social": 0.9865005578281889,
+          "Streaming media": 0.9458340520959116,
+          "Videoconferencing": 0.9230769230769231
+        }
+      },
+      "aps": {
+        "coverage": 0.9542693924116468,
+        "mean_size": 2.2455770956890837,
+        "singleton_rate": 0.5012624885704938,
+        "empty_rate": 0.01355182914041725,
+        "worst_class_coverage": 0.9044289044289044,
+        "per_class": {
+          "Advertising": 0.9674505611972207,
+          "Analytics & Telemetry": 0.9329285512567072,
+          "Antivirus": 0.9583141762452108,
+          "Authentication services": 0.962812271136789,
+          "Blogs & News": 0.9490196078431372,
+          "E-commerce": 0.9401017878115621,
+          "File sharing": 0.955146416083916,
+          "Games": 0.9525579748628076,
+          "Information systems": 0.928110599078341,
+          "Instant messaging": 0.9725096525096525,
+          "Mail": 0.9747899159663865,
+          "Music": 0.9683426443202979,
+          "Other services and APIs": 0.934857455141634,
+          "Search": 0.9752184273232725,
+          "Social": 0.9650055782818892,
+          "Streaming media": 0.9607432415781562,
+          "Videoconferencing": 0.9044289044289044
+        }
+      },
+      "classwise": {
+        "coverage": 0.9484351013765739,
+        "mean_size": 1.693886367640027,
+        "singleton_rate": 0.6004118816532309,
+        "empty_rate": 8.388628375374343e-06,
+        "worst_class_coverage": 0.8433179723502304,
+        "per_class": {
+          "Advertising": 0.935542490646713,
+          "Analytics & Telemetry": 0.921349901157865,
+          "Antivirus": 0.946360153256705,
+          "Authentication services": 0.9380747009520709,
+          "Blogs & News": 0.8879551820728291,
+          "E-commerce": 0.9369698551481143,
+          "File sharing": 0.9244973776223776,
+          "Games": 0.9460966542750929,
+          "Information systems": 0.8433179723502304,
+          "Instant messaging": 0.9604633204633205,
+          "Mail": 0.9649859943977591,
+          "Music": 0.9411545623836126,
+          "Other services and APIs": 0.9691046543401038,
+          "Search": 0.9510722795869738,
+          "Social": 0.9586463369282261,
+          "Streaming media": 0.9491608960299662,
+          "Videoconferencing": 0.9627039627039627
+        }
+      }
+    }
+  },
+  "qos_rule": {
+    "conformal_lac_90": {
+      "promoted_frac": 0.08437282419951514,
+      "precision": 0.9439252336448598,
+      "recall": 0.7694614418284232,
+      "wrongly_promoted_per_1000": 4.731186403711129
+    },
+    "argmax": {
+      "promoted_frac": 0.10570510615809209,
+      "precision": 0.8618760415840012,
+      "recall": 0.8802123434777323,
+      "wrongly_promoted_per_1000": 14.600407687339043
+    },
+    "argmax_p>=0.9": {
+      "promoted_frac": 0.0692145727252137,
+      "precision": 0.9807902072476063,
+      "recall": 0.6558738906674231,
+      "wrongly_promoted_per_1000": 1.3295975974968333
+    }
+  },
+  "probe": {
+    "hour": {
+      "accuracy": 0.20055,
+      "chance": 0.20115,
+      "n": 20000,
+      "above_chance": -0.0005999999999999894
+    },
+    "asn_top20": {
+      "accuracy": 0.9527429114367155,
+      "chance": 0.6321948292243836,
+      "n": 19997,
+      "above_chance": 0.3205480822123319
+    },
+    "class_control": {
+      "accuracy": 0.85405,
+      "chance": 0.22965,
+      "n": 20000,
+      "above_chance": 0.6244
+    }
+  },
+  "counterfactual": {
+    "none": 0.82855,
+    "swap_timing": 0.774075,
+    "swap_sizes": 0.4675,
+    "shuffle_timing": 0.774775,
+    "shuffle_order": 0.711225,
+    "zero_timing": 0.72445,
+    "constant_size": 0.394925,
+    "flip_direction": 0.48175
+  },
+  "robustness": {
+    "jitter": {
+      "0.0": 0.82855,
+      "0.002": 0.82905,
+      "0.005": 0.8275,
+      "0.01": 0.824175,
+      "0.02": 0.81805,
+      "0.05": 0.79915
+    },
+    "loss": {
+      "0.0": 0.82855,
+      "0.01": 0.8252,
+      "0.03": 0.81875,
+      "0.1": 0.798925,
+      "0.2": 0.775225
+    },
+    "rate": {
+      "0.25": 0.808475,
+      "0.5": 0.824375,
+      "1.0": 0.82855,
+      "2.0": 0.825575,
+      "4.0": 0.813
+    },
+    "delay": {
+      "0.0": 0.82855,
+      "0.05": 0.808675,
+      "0.2": 0.737075
+    }
+  },
+  "prefix": {
+    "2": 0.403125,
+    "4": 0.49185,
+    "8": 0.7487,
+    "16": 0.81015,
+    "30": 0.82855
+  },
+  "deploy": {
+    "params": 318929,
+    "fp32_bytes": 1297745,
+    "int8_bytes": 375715,
+    "cpu_latency_ms_batch1_fp32": 9.941248539998924,
+    "cpu_latency_ms_batch1_int8": 11.232029580005474,
+    "int8_argmax_agreement": 0.9024,
+    "int8_acc": 0.7916,
+    "fp32_acc": 0.8186,
+    "state_bytes_per_flow": 7172,
+    "kv_cache_bytes_at": {
+      "32": 49152,
+      "512": 786432,
+      "4096": 6291456
+    }
+  }
+}

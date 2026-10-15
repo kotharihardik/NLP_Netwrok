@@ -1,0 +1,130 @@
+{
+  "split": "device: train=50,187 val=8,857 test=53,427  (device 'Nexus7_bc_ee_7b_a4_09_47' held out entirely)",
+  "features": 85,
+  "rows": [
+    {
+      "model": "FlowPrism (this project)",
+      "acc": {
+        "value": 0.6550058958953339,
+        "lo": 0.6510373968218317,
+        "hi": 0.6589187115129054
+      },
+      "macro_f1": 0.6052054016073306,
+      "train_flows": 50187
+    },
+    {
+      "model": "majority class",
+      "acc": {
+        "value": 0.07488722930353567,
+        "lo": 0.07254758829805155,
+        "hi": 0.07722733823722087
+      },
+      "macro_f1": 0.0069669847461168765,
+      "train_flows": 50187,
+      "seconds": 0.7,
+      "flowprism_minus_this": {
+        "diff": 0.5801186665917982,
+        "lo": 0.5757196735732869,
+        "hi": 0.5847623860594832,
+        "significant": true
+      },
+      "mcnemar": {
+        "a_only": 31817,
+        "b_only": 823,
+        "p_value": 0.0
+      }
+    },
+    {
+      "model": "logistic regression",
+      "acc": {
+        "value": 0.38952215172103993,
+        "lo": 0.38529114492672245,
+        "hi": 0.3936417916034963
+      },
+      "macro_f1": 0.32907542000862,
+      "train_flows": 50187,
+      "seconds": 13.1,
+      "flowprism_minus_this": {
+        "diff": 0.26548374417429393,
+        "lo": 0.2614020064761263,
+        "hi": 0.2696960338405675,
+        "significant": true
+      },
+      "mcnemar": {
+        "a_only": 15798,
+        "b_only": 1614,
+        "p_value": 0.0
+      }
+    },
+    {
+      "model": "random forest (300 trees)",
+      "acc": {
+        "value": 0.6746027289572688,
+        "lo": 0.6709711381885564,
+        "hi": 0.6787392142549648
+      },
+      "macro_f1": 0.6216228131013086,
+      "train_flows": 50187,
+      "seconds": 25.2,
+      "flowprism_minus_this": {
+        "diff": -0.019596833061934937,
+        "lo": -0.022573792277312973,
+        "hi": -0.016544537406180494,
+        "significant": true
+      },
+      "mcnemar": {
+        "a_only": 2851,
+        "b_only": 3898,
+        "p_value": 2.8132987180963633e-37
+      }
+    },
+    {
+      "model": "GBDT (tuned)",
+      "acc": {
+        "value": 0.6578696164860464,
+        "lo": 0.6538824002845004,
+        "hi": 0.6619312332715668
+      },
+      "macro_f1": 0.599180166697185,
+      "train_flows": 50187,
+      "seconds": 766.3,
+      "flowprism_minus_this": {
+        "diff": -0.002863720590712493,
+        "lo": -0.005970763845995486,
+        "hi": 0.00028075692065809843,
+        "significant": false
+      },
+      "mcnemar": {
+        "a_only": 3772,
+        "b_only": 3925,
+        "p_value": 0.0831710843291288
+      },
+      "iters": 163
+    },
+    {
+      "model": "XGBoost (tuned)",
+      "acc": {
+        "value": 0.6666292324105789,
+        "lo": 0.6629026522170438,
+        "hi": 0.6705223950437045
+      },
+      "macro_f1": 0.612988511045966,
+      "train_flows": 50187,
+      "seconds": 330.1,
+      "iters": 548,
+      "flowprism_minus_this": {
+        "diff": 0.011922810563947062,
+        "lo": 0.00896503640481403,
+        "hi": 0.014973702435098324,
+        "significant": true
+      },
+      "mcnemar": {
+        "a_only": 3761,
+        "b_only": 3124,
+        "p_value": 1.7166095427470933e-14
+      },
+      "vs_run": "artifacts/runs/mirage/lstm"
+    }
+  ],
+  "xgboost_compared_against": "artifacts/runs/mirage/lstm"
+}

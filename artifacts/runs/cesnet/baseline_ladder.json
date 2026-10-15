@@ -1,0 +1,128 @@
+{
+  "split": "purged: train=1,130,228 val=232,360 test=238,418 dropped=22,771  (whole-lifetime containment, 15 min embargo at each cut)",
+  "features": 102,
+  "rows": [
+    {
+      "model": "FlowPrism (this project)",
+      "acc": {
+        "value": 0.8730926356231492,
+        "lo": 0.8716958241407947,
+        "hi": 0.874329958308517
+      },
+      "macro_f1": 0.8414034472435942,
+      "train_flows": 1130228
+    },
+    {
+      "model": "majority class",
+      "acc": {
+        "value": 0.23024687733308727,
+        "lo": 0.22861098994203458,
+        "hi": 0.23194148512276758
+      },
+      "macro_f1": 0.02201823749413646,
+      "train_flows": 300000,
+      "seconds": 1.3,
+      "flowprism_minus_this": {
+        "diff": 0.642845758290062,
+        "lo": 0.6406727889672759,
+        "hi": 0.6448297737586928,
+        "significant": true
+      },
+      "mcnemar": {
+        "a_only": 159258,
+        "b_only": 5992,
+        "p_value": 0.0
+      }
+    },
+    {
+      "model": "logistic regression",
+      "acc": {
+        "value": 0.47122700467246603,
+        "lo": 0.4691965371742067,
+        "hi": 0.4733159828536436
+      },
+      "macro_f1": 0.40014888819901234,
+      "train_flows": 300000,
+      "seconds": 100.7,
+      "flowprism_minus_this": {
+        "diff": 0.4018656309506832,
+        "lo": 0.3996880478822908,
+        "hi": 0.40402171815886384,
+        "significant": true
+      },
+      "mcnemar": {
+        "a_only": 101818,
+        "b_only": 6006,
+        "p_value": 0.0
+      }
+    },
+    {
+      "model": "random forest (300 trees)",
+      "acc": {
+        "value": 0.8276514357137464,
+        "lo": 0.826145572062512,
+        "hi": 0.8292161246214631
+      },
+      "macro_f1": 0.7711109996691357,
+      "train_flows": 300000,
+      "seconds": 114.5,
+      "flowprism_minus_this": {
+        "diff": 0.04544119990940276,
+        "lo": 0.04390482262245292,
+        "hi": 0.04686328213473814,
+        "significant": true
+      },
+      "mcnemar": {
+        "a_only": 21299,
+        "b_only": 10465,
+        "p_value": 0.0
+      }
+    },
+    {
+      "model": "GBDT (tuned)",
+      "acc": {
+        "value": 0.8813344630019545,
+        "lo": 0.880126395658046,
+        "hi": 0.8826347004001376
+      },
+      "macro_f1": 0.8338454753120361,
+      "train_flows": 300000,
+      "seconds": 1270.8,
+      "flowprism_minus_this": {
+        "diff": -0.0082418273788053,
+        "lo": -0.009563141205781459,
+        "hi": -0.007008489291915859,
+        "significant": true
+      },
+      "mcnemar": {
+        "a_only": 11027,
+        "b_only": 12992,
+        "p_value": 7.67380238051142e-37
+      },
+      "iters": 535
+    },
+    {
+      "model": "XGBoost (tuned)",
+      "acc": {
+        "value": 0.8834777575518626,
+        "lo": 0.8823955196335846,
+        "hi": 0.8847657265810468
+      },
+      "macro_f1": 0.8360619214436232,
+      "train_flows": 300000,
+      "seconds": 1026.3,
+      "iters": 1318,
+      "flowprism_minus_this": {
+        "diff": -0.010385121928713437,
+        "lo": -0.011668686928000344,
+        "hi": -0.00923567012557777,
+        "significant": true
+      },
+      "mcnemar": {
+        "a_only": 10598,
+        "b_only": 13074,
+        "p_value": 2.5096241958736955e-58
+      }
+    }
+  ]
+}

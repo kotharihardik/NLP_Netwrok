@@ -1,0 +1,13 @@
+{
+  "n_flows": 112471,
+  "n_features": 21,
+  "n_classes": 20,
+  "encoder": {
+    "device": 0.3739,
+    "random": 0.4298
+  },
+  "gbdt": {
+    "device": 0.5678402305950175,
+    "random": 0.7093829648509277
+  }
+}

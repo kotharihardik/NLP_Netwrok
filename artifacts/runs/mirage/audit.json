@@ -1,0 +1,49 @@
+{
+  "n_flows": 112471,
+  "n_classes": 20,
+  "class_share": {
+    "air.com.hypah.io.slither": 0.026362351183860728,
+    "com.accuweather.android": 0.09408647562482773,
+    "com.android.vending": 0.020111851054938606,
+    "com.contextlogic.wish": 0.05412061775924461,
+    "com.dropbox.android": 0.04137955561878173,
+    "com.duolingo": 0.07101386135092602,
+    "com.facebook.katana": 0.04689208773817251,
+    "com.facebook.orca": 0.028798534733397944,
+    "com.google.android.youtube": 0.0380186892621209,
+    "com.iconology.comics": 0.048385806118910656,
+    "com.joelapenna.foursquared": 0.056352304149514094,
+    "com.pinterest": 0.03512016430902188,
+    "com.spotify.music": 0.055249797725635943,
+    "com.trello": 0.019409447768758168,
+    "com.tripadvisor.tripadvisor": 0.030932418134452435,
+    "com.twitter.android": 0.03994807550390767,
+    "com.viber.voip": 0.023161526082278987,
+    "com.waze": 0.10397346871638022,
+    "de.motain.iliga": 0.09485111717687227,
+    "it.subito": 0.07183184998799691
+  },
+  "imbalance_ratio": 5.3568483737975265,
+  "length_percentiles": [
+    6.0,
+    18.0,
+    27.0,
+    32.0,
+    32.0
+  ],
+  "zero_gap_fraction": 0.0007049028414041633,
+  "splits": {
+    "random": {
+      "split": "random: train=78,729 val=16,871 test=16,871  (i.i.d. -- optimistic, for comparison)",
+      "test_dup_frac": 0.2990338450595697,
+      "test_conflicting_label_frac": 0.10153517870902733
+    },
+    "device": {
+      "split": "device: train=50,187 val=8,857 test=53,427  (device 'Nexus7_bc_ee_7b_a4_09_47' held out entirely)",
+      "test_dup_frac": 0.1126396765680274,
+      "test_conflicting_label_frac": 0.04563235817096225,
+      "model_acc_on_duplicates": 0.6676636756397474,
+      "model_acc_on_novel": 0.635448965386319
+    }
+  }
+}

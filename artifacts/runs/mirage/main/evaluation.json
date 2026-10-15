@@ -1,0 +1,580 @@
+{
+  "run": "artifacts/runs/mirage/main",
+  "split": "device: train=50,187 val=8,857 test=53,427  (device 'Nexus7_bc_ee_7b_a4_09_47' held out entirely)",
+  "classes": [
+    "air.com.hypah.io.slither",
+    "com.accuweather.android",
+    "com.android.vending",
+    "com.contextlogic.wish",
+    "com.dropbox.android",
+    "com.duolingo",
+    "com.facebook.katana",
+    "com.facebook.orca",
+    "com.google.android.youtube",
+    "com.iconology.comics",
+    "com.joelapenna.foursquared",
+    "com.pinterest",
+    "com.spotify.music",
+    "com.trello",
+    "com.tripadvisor.tripadvisor",
+    "com.twitter.android",
+    "com.viber.voip",
+    "com.waze",
+    "de.motain.iliga",
+    "it.subito"
+  ],
+  "head": {
+    "acc": {
+      "value": 0.6390963370580418,
+      "lo": 0.6350155352162764,
+      "hi": 0.6432520074119826
+    },
+    "macro_f1": {
+      "value": 0.5887333110638532,
+      "lo": 0.5847400145332156,
+      "hi": 0.5929443383204054
+    }
+  },
+  "per_class": {
+    "air.com.hypah.io.slither": {
+      "n": 1579,
+      "recall": 0.675110829639012,
+      "precision": 0.44903117101937656
+    },
+    "com.accuweather.android": {
+      "n": 4001,
+      "recall": 0.699325168707823,
+      "precision": 0.7119592875318066
+    },
+    "com.android.vending": {
+      "n": 1205,
+      "recall": 0.8423236514522822,
+      "precision": 0.49926217412690604
+    },
+    "com.contextlogic.wish": {
+      "n": 2819,
+      "recall": 0.5615466477474281,
+      "precision": 0.752019002375297
+    },
+    "com.dropbox.android": {
+      "n": 2440,
+      "recall": 0.6217213114754099,
+      "precision": 0.6414376321353066
+    },
+    "com.duolingo": {
+      "n": 3851,
+      "recall": 0.6733316021812517,
+      "precision": 0.7038545059717698
+    },
+    "com.facebook.katana": {
+      "n": 2221,
+      "recall": 0.45069788383610987,
+      "precision": 0.5521235521235521
+    },
+    "com.facebook.orca": {
+      "n": 1092,
+      "recall": 0.445970695970696,
+      "precision": 0.2863021751910641
+    },
+    "com.google.android.youtube": {
+      "n": 2522,
+      "recall": 0.5654242664551943,
+      "precision": 0.6125429553264605
+    },
+    "com.iconology.comics": {
+      "n": 2748,
+      "recall": 0.740174672489083,
+      "precision": 0.8482068390325271
+    },
+    "com.joelapenna.foursquared": {
+      "n": 3414,
+      "recall": 0.5928529584065613,
+      "precision": 0.7202846975088968
+    },
+    "com.pinterest": {
+      "n": 2123,
+      "recall": 0.45454545454545453,
+      "precision": 0.404951741502308
+    },
+    "com.spotify.music": {
+      "n": 3715,
+      "recall": 0.7353970390309555,
+      "precision": 0.8347082187595478
+    },
+    "com.trello": {
+      "n": 1306,
+      "recall": 0.5421133231240429,
+      "precision": 0.21052631578947367
+    },
+    "com.tripadvisor.tripadvisor": {
+      "n": 1252,
+      "recall": 0.43210862619808305,
+      "precision": 0.29660087719298245
+    },
+    "com.twitter.android": {
+      "n": 2231,
+      "recall": 0.421335723890632,
+      "precision": 0.6536856745479833
+    },
+    "com.viber.voip": {
+      "n": 988,
+      "recall": 0.4949392712550607,
+      "precision": 0.2660500544069641
+    },
+    "com.waze": {
+      "n": 5278,
+      "recall": 0.9071618037135278,
+      "precision": 0.9841726618705036
+    },
+    "de.motain.iliga": {
+      "n": 5116,
+      "recall": 0.6317435496481626,
+      "precision": 0.7896408502321036
+    },
+    "it.subito": {
+      "n": 3526,
+      "recall": 0.6256381168462848,
+      "precision": 0.7853328586685653
+    }
+  },
+  "prior_correction": {
+    "val_sweep": [
+      {
+        "tau": 0.0,
+        "acc": 0.7204471039855481,
+        "macro_f1": 0.6841648591848524
+      },
+      {
+        "tau": 0.1,
+        "acc": 0.723269730156938,
+        "macro_f1": 0.686822184311804
+      },
+      {
+        "tau": 0.2,
+        "acc": 0.724963305859772,
+        "macro_f1": 0.6885306377791933
+      },
+      {
+        "tau": 0.30000000000000004,
+        "acc": 0.7272214067968839,
+        "macro_f1": 0.691194584739841
+      },
+      {
+        "tau": 0.4,
+        "acc": 0.7307214632494072,
+        "macro_f1": 0.6952020666048543
+      },
+      {
+        "tau": 0.5,
+        "acc": 0.7312859884836852,
+        "macro_f1": 0.6959699097976166
+      },
+      {
+        "tau": 0.6000000000000001,
+        "acc": 0.7309472733431185,
+        "macro_f1": 0.6967548484673732
+      },
+      {
+        "tau": 0.7000000000000001,
+        "acc": 0.7298182228745624,
+        "macro_f1": 0.6969086162725203
+      },
+      {
+        "tau": 0.8,
+        "acc": 0.7304956531556961,
+        "macro_f1": 0.7004318044707531
+      },
+      {
+        "tau": 0.9,
+        "acc": 0.7299311279214181,
+        "macro_f1": 0.7009557193014683
+      },
+      {
+        "tau": 1.0,
+        "acc": 0.7297053178277069,
+        "macro_f1": 0.7016662592425404
+      },
+      {
+        "tau": 1.1,
+        "acc": 0.7295924127808513,
+        "macro_f1": 0.703387825359493
+      },
+      {
+        "tau": 1.2000000000000002,
+        "acc": 0.7285762673591509,
+        "macro_f1": 0.7030266472111479
+      },
+      {
+        "tau": 1.3,
+        "acc": 0.7288020774528622,
+        "macro_f1": 0.7059219763827966
+      },
+      {
+        "tau": 1.4000000000000001,
+        "acc": 0.728011742124873,
+        "macro_f1": 0.7057152940494059
+      },
+      {
+        "tau": 1.5,
+        "acc": 0.727447216890595,
+        "macro_f1": 0.7063044497993755
+      }
+    ],
+    "tau_for_acc": 0.5,
+    "tau_for_macro_f1": 1.5,
+    "test": {
+      "tau=0": {
+        "acc": 0.6390963370580418,
+        "macro_f1": 0.5887333110638532
+      },
+      "tau=0.5": {
+        "acc": 0.6419974919048421,
+        "macro_f1": 0.5879420476510308
+      },
+      "tau=1": {
+        "acc": 0.6418103206244034,
+        "macro_f1": 0.5919630971664265
+      },
+      "tau=1.5": {
+        "acc": 0.635540082729706,
+        "macro_f1": 0.5938229545447804
+      }
+    }
+  },
+  "embedding": {
+    "prototype_acc": 0.6354277799614427,
+    "prototype_macro_f1": 0.5883077386087685,
+    "knn10_acc": 0.6634098863870328,
+    "knn10_macro_f1": 0.6096512272992797
+  },
+  "geometry": {
+    "intra_class_cos": 0.6058920800685883,
+    "inter_class_cos": 0.13638430833816528,
+    "alignment": 1.1462870836257935,
+    "uniformity": -2.9768059253692627
+  },
+  "calibration": {
+    "temperature": 1.0142609921754628,
+    "ece_raw": 0.04076998219866554,
+    "ece_scaled": 0.038859160786185815,
+    "reliability": [
+      {
+        "bin": 0.0,
+        "n": 18,
+        "confidence": 0.09755370765924454,
+        "accuracy": 0.0
+      },
+      {
+        "bin": 0.1,
+        "n": 3721,
+        "confidence": 0.1590537130832672,
+        "accuracy": 0.08357968288094599
+      },
+      {
+        "bin": 0.2,
+        "n": 5698,
+        "confidence": 0.24893487989902496,
+        "accuracy": 0.15356265356265356
+      },
+      {
+        "bin": 0.3,
+        "n": 4196,
+        "confidence": 0.34760645031929016,
+        "accuracy": 0.26644423260247857
+      },
+      {
+        "bin": 0.4,
+        "n": 3598,
+        "confidence": 0.4504346251487732,
+        "accuracy": 0.3810450250138966
+      },
+      {
+        "bin": 0.5,
+        "n": 3639,
+        "confidence": 0.5494964718818665,
+        "accuracy": 0.4987633965375103
+      },
+      {
+        "bin": 0.6,
+        "n": 3456,
+        "confidence": 0.651199221611023,
+        "accuracy": 0.5928819444444444
+      },
+      {
+        "bin": 0.7,
+        "n": 3809,
+        "confidence": 0.7509802579879761,
+        "accuracy": 0.7051719611446574
+      },
+      {
+        "bin": 0.8,
+        "n": 5506,
+        "confidence": 0.8545743227005005,
+        "accuracy": 0.8592444605884489
+      },
+      {
+        "bin": 0.9,
+        "n": 19786,
+        "confidence": 0.9679999947547913,
+        "accuracy": 0.969827150510462
+      }
+    ]
+  },
+  "conformal": {
+    "alpha=0.1": {
+      "lac": {
+        "coverage": 0.8366930578172085,
+        "mean_size": 3.248076815093492,
+        "singleton_rate": 0.3848428697100717,
+        "empty_rate": 0.0,
+        "worst_class_coverage": 0.6886446886446886,
+        "per_class": {
+          "air.com.hypah.io.slither": 0.830905636478784,
+          "com.accuweather.android": 0.8845288677830543,
+          "com.android.vending": 0.9095435684647303,
+          "com.contextlogic.wish": 0.7665838949982263,
+          "com.dropbox.android": 0.8803278688524591,
+          "com.duolingo": 0.8239418332900545,
+          "com.facebook.katana": 0.8271049076992346,
+          "com.facebook.orca": 0.6886446886446886,
+          "com.google.android.youtube": 0.816812053925456,
+          "com.iconology.comics": 0.8435225618631732,
+          "com.joelapenna.foursquared": 0.8678968951376684,
+          "com.pinterest": 0.7875647668393783,
+          "com.spotify.music": 0.8244952893674293,
+          "com.trello": 0.7526799387442573,
+          "com.tripadvisor.tripadvisor": 0.7843450479233227,
+          "com.twitter.android": 0.7350963693411027,
+          "com.viber.voip": 0.8370445344129555,
+          "com.waze": 0.9190981432360743,
+          "de.motain.iliga": 0.8534010946051602,
+          "it.subito": 0.839194554736245
+        }
+      },
+      "aps": {
+        "coverage": 0.8519288000449211,
+        "mean_size": 4.227881033934153,
+        "singleton_rate": 0.3824657944484998,
+        "empty_rate": 0.023134370262226964,
+        "worst_class_coverage": 0.7252747252747253,
+        "per_class": {
+          "air.com.hypah.io.slither": 0.8480050664977834,
+          "com.accuweather.android": 0.884028992751812,
+          "com.android.vending": 0.8970954356846473,
+          "com.contextlogic.wish": 0.8449804895352963,
+          "com.dropbox.android": 0.8938524590163934,
+          "com.duolingo": 0.8553622435730979,
+          "com.facebook.katana": 0.85006753714543,
+          "com.facebook.orca": 0.7252747252747253,
+          "com.google.android.youtube": 0.8053132434575734,
+          "com.iconology.comics": 0.8413391557496361,
+          "com.joelapenna.foursquared": 0.8948447568834212,
+          "com.pinterest": 0.8356099858690532,
+          "com.spotify.music": 0.8215343203230148,
+          "com.trello": 0.8039816232771823,
+          "com.tripadvisor.tripadvisor": 0.865814696485623,
+          "com.twitter.android": 0.8005378753922008,
+          "com.viber.voip": 0.8987854251012146,
+          "com.waze": 0.8459643804471391,
+          "de.motain.iliga": 0.8770523846755277,
+          "it.subito": 0.8615995462280204
+        }
+      },
+      "classwise": {
+        "coverage": 0.8354202931102251,
+        "mean_size": 3.3895783031051714,
+        "singleton_rate": 0.3718157485915361,
+        "empty_rate": 0.0,
+        "worst_class_coverage": 0.5714285714285714,
+        "per_class": {
+          "air.com.hypah.io.slither": 0.8518049398353388,
+          "com.accuweather.android": 0.8732816795801049,
+          "com.android.vending": 0.8307053941908714,
+          "com.contextlogic.wish": 0.8002837885775097,
+          "com.dropbox.android": 0.8713114754098361,
+          "com.duolingo": 0.8156323032978448,
+          "com.facebook.katana": 0.8208014407924359,
+          "com.facebook.orca": 0.5714285714285714,
+          "com.google.android.youtube": 0.7561459159397304,
+          "com.iconology.comics": 0.7980349344978166,
+          "com.joelapenna.foursquared": 0.8576449912126538,
+          "com.pinterest": 0.8492699010833726,
+          "com.spotify.music": 0.8473755047106326,
+          "com.trello": 0.7320061255742726,
+          "com.tripadvisor.tripadvisor": 0.853035143769968,
+          "com.twitter.android": 0.6786194531600179,
+          "com.viber.voip": 0.9048582995951417,
+          "com.waze": 0.8959833270178098,
+          "de.motain.iliga": 0.897185301016419,
+          "it.subito": 0.8774815655133296
+        }
+      }
+    },
+    "alpha=0.05": {
+      "lac": {
+        "coverage": 0.9021281374585883,
+        "mean_size": 4.974900331293166,
+        "singleton_rate": 0.29000318191176744,
+        "empty_rate": 0.0,
+        "worst_class_coverage": 0.771978021978022,
+        "per_class": {
+          "air.com.hypah.io.slither": 0.8898036732108929,
+          "com.accuweather.android": 0.9375156210947263,
+          "com.android.vending": 0.9286307053941909,
+          "com.contextlogic.wish": 0.8765519687832565,
+          "com.dropbox.android": 0.9385245901639344,
+          "com.duolingo": 0.8857439626071151,
+          "com.facebook.katana": 0.9135524538496173,
+          "com.facebook.orca": 0.771978021978022,
+          "com.google.android.youtube": 0.8758921490880254,
+          "com.iconology.comics": 0.8802765647743813,
+          "com.joelapenna.foursquared": 0.9302870533099004,
+          "com.pinterest": 0.8996702779086199,
+          "com.spotify.music": 0.8740242261103633,
+          "com.trello": 0.8200612557427259,
+          "com.tripadvisor.tripadvisor": 0.9169329073482428,
+          "com.twitter.android": 0.8547736441057822,
+          "com.viber.voip": 0.9220647773279352,
+          "com.waze": 0.9285714285714286,
+          "de.motain.iliga": 0.9243549648162627,
+          "it.subito": 0.9220079410096427
+        }
+      },
+      "aps": {
+        "coverage": 0.9110562075355157,
+        "mean_size": 5.763340633013271,
+        "singleton_rate": 0.2845752147790443,
+        "empty_rate": 0.007355831321242069,
+        "worst_class_coverage": 0.7976190476190477,
+        "per_class": {
+          "air.com.hypah.io.slither": 0.8879037365421153,
+          "com.accuweather.android": 0.9492626843289178,
+          "com.android.vending": 0.9377593360995851,
+          "com.contextlogic.wish": 0.8989003192621497,
+          "com.dropbox.android": 0.9372950819672131,
+          "com.duolingo": 0.9067774603998962,
+          "com.facebook.katana": 0.9144529491220171,
+          "com.facebook.orca": 0.7976190476190477,
+          "com.google.android.youtube": 0.8703409992069786,
+          "com.iconology.comics": 0.8893740902474527,
+          "com.joelapenna.foursquared": 0.9507908611599297,
+          "com.pinterest": 0.9218087611869995,
+          "com.spotify.music": 0.8802153432032301,
+          "com.trello": 0.8407350689127105,
+          "com.tripadvisor.tripadvisor": 0.9369009584664537,
+          "com.twitter.android": 0.8798744957418199,
+          "com.viber.voip": 0.9524291497975709,
+          "com.waze": 0.8999621068586586,
+          "de.motain.iliga": 0.9388193901485535,
+          "it.subito": 0.9330686330119116
+        }
+      },
+      "classwise": {
+        "coverage": 0.9069758736219514,
+        "mean_size": 5.208789563329403,
+        "singleton_rate": 0.27924083328654054,
+        "empty_rate": 0.0,
+        "worst_class_coverage": 0.7545787545787546,
+        "per_class": {
+          "air.com.hypah.io.slither": 0.9290690310322989,
+          "com.accuweather.android": 0.939265183704074,
+          "com.android.vending": 0.9112033195020747,
+          "com.contextlogic.wish": 0.88116353316779,
+          "com.dropbox.android": 0.9311475409836065,
+          "com.duolingo": 0.8924954557257855,
+          "com.facebook.katana": 0.9144529491220171,
+          "com.facebook.orca": 0.7545787545787546,
+          "com.google.android.youtube": 0.8608247422680413,
+          "com.iconology.comics": 0.8726346433770015,
+          "com.joelapenna.foursquared": 0.9273579379027533,
+          "com.pinterest": 0.9218087611869995,
+          "com.spotify.music": 0.9047106325706595,
+          "com.trello": 0.8169984686064319,
+          "com.tripadvisor.tripadvisor": 0.9249201277955271,
+          "com.twitter.android": 0.8274316450022412,
+          "com.viber.voip": 0.9220647773279352,
+          "com.waze": 0.9327396741189845,
+          "de.motain.iliga": 0.9511336982017201,
+          "it.subito": 0.9251276233692569
+        }
+      }
+    }
+  },
+  "probe": {
+    "device": {
+      "accuracy": 0.5710876597549981,
+      "chance": 0.530307047780665,
+      "n": 18857,
+      "above_chance": 0.040780611974333136
+    },
+    "hour": {
+      "accuracy": 0.19881211221297132,
+      "chance": 0.1624330487352177,
+      "n": 18857,
+      "above_chance": 0.03637906347775363
+    },
+    "class_control": {
+      "accuracy": 0.6886567322479715,
+      "chance": 0.09922044863976243,
+      "n": 18857,
+      "above_chance": 0.5894362836082091
+    }
+  },
+  "counterfactual": {
+    "none": 0.638675,
+    "swap_timing": 0.47325,
+    "swap_sizes": 0.35055,
+    "shuffle_timing": 0.39275,
+    "shuffle_order": 0.411075,
+    "zero_timing": 0.07585,
+    "constant_size": 0.0639,
+    "flip_direction": 0.065275
+  },
+  "robustness": {
+    "jitter": {
+      "0.0": 0.638675,
+      "0.002": 0.63835,
+      "0.005": 0.636975,
+      "0.01": 0.63435,
+      "0.02": 0.626775,
+      "0.05": 0.602475
+    },
+    "loss": {
+      "0.0": 0.638675,
+      "0.01": 0.631925,
+      "0.03": 0.6184,
+      "0.1": 0.5741,
+      "0.2": 0.514025
+    },
+    "rate": {
+      "0.25": 0.5264,
+      "0.5": 0.61245,
+      "1.0": 0.638675,
+      "2.0": 0.61055,
+      "4.0": 0.528425
+    }
+  },
+  "prefix": {
+    "2": 0.076875,
+    "4": 0.335025,
+    "8": 0.49175,
+    "16": 0.602625,
+    "32": 0.638675
+  },
+  "deploy": {
+    "params": 137684,
+    "fp32_bytes": 569455,
+    "int8_bytes": 184457,
+    "cpu_latency_ms_batch1_fp32": 4.33645228999012,
+    "cpu_latency_ms_batch1_int8": 5.723817289999715,
+    "int8_argmax_agreement": 0.9252,
+    "int8_acc": 0.641,
+    "fp32_acc": 0.644,
+    "state_bytes_per_flow": 7172,
+    "kv_cache_bytes_at": {
+      "32": 49152,
+      "512": 786432,
+      "4096": 6291456
+    }
+  }
+}

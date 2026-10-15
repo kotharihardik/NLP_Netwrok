@@ -1,0 +1,42 @@
+[
+  {
+    "features": "stats",
+    "split": "device: train=50,187 val=8,857 test=53,427  (device 'Nexus7_bc_ee_7b_a4_09_47' held out entirely)",
+    "n_train_used": 50187,
+    "n_features": 21,
+    "acc": 0.5684578958204654,
+    "macro_f1": 0.5026280592611798,
+    "iters": 121,
+    "seconds": 265.4
+  },
+  {
+    "features": "stats+seq",
+    "split": "device: train=50,187 val=8,857 test=53,427  (device 'Nexus7_bc_ee_7b_a4_09_47' held out entirely)",
+    "n_train_used": 50187,
+    "n_features": 85,
+    "acc": 0.6515806614633051,
+    "macro_f1": 0.5928360838022888,
+    "iters": 96,
+    "seconds": 331.2
+  },
+  {
+    "features": "stats",
+    "split": "random: train=78,729 val=16,871 test=16,871  (i.i.d. -- optimistic, for comparison)",
+    "n_train_used": 78729,
+    "n_features": 21,
+    "acc": 0.7093236915416987,
+    "macro_f1": 0.6666756338344431,
+    "iters": 153,
+    "seconds": 237.1
+  },
+  {
+    "features": "stats+seq",
+    "split": "random: train=78,729 val=16,871 test=16,871  (i.i.d. -- optimistic, for comparison)",
+    "n_train_used": 78729,
+    "n_features": 85,
+    "acc": 0.7797996562148065,
+    "macro_f1": 0.7450329013474942,
+    "iters": 150,
+    "seconds": 229.6
+  }
+]

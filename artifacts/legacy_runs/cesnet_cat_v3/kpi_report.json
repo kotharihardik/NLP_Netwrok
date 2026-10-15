@@ -1,0 +1,46 @@
+{
+  "run": "artifacts/runs/cesnet_cat_v3",
+  "n": 20000,
+  "kpi": {
+    "accuracy": {
+      "value": 0.8030927181243896,
+      "target": 0.9,
+      "met": false
+    },
+    "intra_similarity": {
+      "value": 0.7902065024656408,
+      "target": 0.7,
+      "met": true
+    },
+    "inter_similarity": {
+      "value": 0.030332961140255278,
+      "target": 0.3,
+      "met": true
+    },
+    "latency_ms": {
+      "value": 2.1447529166471213,
+      "target": 100.0,
+      "met": true
+    }
+  },
+  "probe": {
+    "hour": {
+      "accuracy": 0.32845,
+      "chance": 0.32925,
+      "n": 20000,
+      "above_chance": -0.0007999999999999674
+    },
+    "asn": {
+      "accuracy": 0.9422,
+      "chance": 0.429,
+      "n": 20000,
+      "above_chance": 0.5132000000000001
+    },
+    "class_control": {
+      "accuracy": 0.8491,
+      "chance": 0.2893,
+      "n": 20000,
+      "above_chance": 0.5598
+    }
+  }
+}

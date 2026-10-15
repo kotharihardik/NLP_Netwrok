@@ -1,0 +1,95 @@
+{
+  "data": "artifacts/real/flows_mirage.npz",
+  "real": true,
+  "split": "random",
+  "n_classes": 20,
+  "epochs": 30,
+  "batches": 150,
+  "max_len": 32,
+  "elapsed_s": 8200.3,
+  "best_val_acc": 0.4337027966976166,
+  "test_acc": 0.42979076504707336,
+  "n_params": 147476,
+  "per_class": {
+    "air.com.hypah.io.slither": {
+      "n": 420,
+      "acc": 0.5952380895614624
+    },
+    "com.accuweather.android": {
+      "n": 1652,
+      "acc": 0.45641645789146423
+    },
+    "com.android.vending": {
+      "n": 343,
+      "acc": 0.5685130953788757
+    },
+    "com.contextlogic.wish": {
+      "n": 880,
+      "acc": 0.41477271914482117
+    },
+    "com.dropbox.android": {
+      "n": 724,
+      "acc": 0.5552486181259155
+    },
+    "com.duolingo": {
+      "n": 1242,
+      "acc": 0.2141706943511963
+    },
+    "com.facebook.katana": {
+      "n": 766,
+      "acc": 0.11488250643014908
+    },
+    "com.facebook.orca": {
+      "n": 467,
+      "acc": 0.6252676844596863
+    },
+    "com.google.android.youtube": {
+      "n": 639,
+      "acc": 0.5712050199508667
+    },
+    "com.iconology.comics": {
+      "n": 783,
+      "acc": 0.6219667792320251
+    },
+    "com.joelapenna.foursquared": {
+      "n": 973,
+      "acc": 0.2774922847747803
+    },
+    "com.pinterest": {
+      "n": 551,
+      "acc": 0.11433757096529007
+    },
+    "com.spotify.music": {
+      "n": 1000,
+      "acc": 0.5559999942779541
+    },
+    "com.trello": {
+      "n": 335,
+      "acc": 0.3820895552635193
+    },
+    "com.tripadvisor.tripadvisor": {
+      "n": 540,
+      "acc": 0.1240740716457367
+    },
+    "com.twitter.android": {
+      "n": 657,
+      "acc": 0.2389649897813797
+    },
+    "com.viber.voip": {
+      "n": 431,
+      "acc": 0.08352668583393097
+    },
+    "com.waze": {
+      "n": 1685,
+      "acc": 0.8646884560585022
+    },
+    "de.motain.iliga": {
+      "n": 1612,
+      "acc": 0.33622828125953674
+    },
+    "it.subito": {
+      "n": 1171,
+      "acc": 0.43637916445732117
+    }
+  }
+}

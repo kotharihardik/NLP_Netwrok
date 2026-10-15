@@ -1,0 +1,51 @@
+{
+  "n_flows": 1623777,
+  "n_classes": 17,
+  "class_share": {
+    "Advertising": 0.07342880210767858,
+    "Analytics & Telemetry": 0.03800275530445375,
+    "Antivirus": 0.01863679556983502,
+    "Authentication services": 0.05010109146760916,
+    "Blogs & News": 0.022335579331398337,
+    "E-commerce": 0.061552171264896594,
+    "File sharing": 0.06203253279237235,
+    "Games": 0.04651131282189611,
+    "Information systems": 0.018010478039780092,
+    "Instant messaging": 0.05132909260323308,
+    "Mail": 0.0057273874429801626,
+    "Music": 0.018925628334432624,
+    "Other services and APIs": 0.26557895573099016,
+    "Search": 0.01840954761645226,
+    "Social": 0.06518629097468433,
+    "Streaming media": 0.18231074833551653,
+    "Videoconferencing": 0.001920830261790874
+  },
+  "imbalance_ratio": 138.26258416159024,
+  "length_percentiles": [
+    11.0,
+    18.0,
+    26.0,
+    30.0,
+    30.0
+  ],
+  "zero_gap_fraction": 0.46648289017350175,
+  "splits": {
+    "random": {
+      "split": "random: train=1,136,643 val=243,567 test=243,567  (i.i.d. -- optimistic, for comparison)",
+      "test_dup_frac": 0.13043638916602002,
+      "test_conflicting_label_frac": 0.05361153193987691
+    },
+    "temporal": {
+      "split": "temporal: train=1,136,644 val=243,566 test=243,567  (test flows start strictly after every training flow)",
+      "test_dup_frac": 0.08723677673904921,
+      "test_conflicting_label_frac": 0.0355302647731425
+    },
+    "purged": {
+      "split": "purged: train=1,130,228 val=232,360 test=238,418 dropped=22,771  (whole-lifetime containment, 15 min embargo at each cut)",
+      "test_dup_frac": 0.08717043176270248,
+      "test_conflicting_label_frac": 0.0355048695987719,
+      "model_acc_on_duplicates": 0.7066833469662706,
+      "model_acc_on_novel": 0.8417763686906977
+    }
+  }
+}

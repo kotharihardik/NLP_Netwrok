@@ -1,0 +1,89 @@
+{
+  "data": "artifacts/real/flows_cesnet.npz",
+  "real": true,
+  "split": "temporal",
+  "n_classes": 17,
+  "epochs": 30,
+  "batches": 400,
+  "max_len": 30,
+  "batch_size": 255,
+  "ce_weight": 1.0,
+  "balanced_sampler": true,
+  "n_stats": 42,
+  "label_field": "app",
+  "flows_seen_per_epoch": 102000,
+  "elapsed_s": 9171.8,
+  "best_val_acc": 0.7773500084877014,
+  "test_acc": 0.8030927181243896,
+  "n_params": 318929,
+  "per_class": {
+    "Advertising": {
+      "n": 3624,
+      "acc": 0.7254415154457092
+    },
+    "Analytics & Telemetry": {
+      "n": 2523,
+      "acc": 0.8410622477531433
+    },
+    "Antivirus": {
+      "n": 1257,
+      "acc": 0.9785202741622925
+    },
+    "Authentication services": {
+      "n": 3774,
+      "acc": 0.7829888463020325
+    },
+    "Blogs & News": {
+      "n": 1349,
+      "acc": 0.7212750315666199
+    },
+    "E-commerce": {
+      "n": 2686,
+      "acc": 0.8015636801719666
+    },
+    "File sharing": {
+      "n": 6109,
+      "acc": 0.9359960556030273
+    },
+    "Games": {
+      "n": 6754,
+      "acc": 0.8146283626556396
+    },
+    "Information systems": {
+      "n": 1322,
+      "acc": 0.7170953154563904
+    },
+    "Instant messaging": {
+      "n": 4949,
+      "acc": 0.8595675826072693
+    },
+    "Mail": {
+      "n": 190,
+      "acc": 0.9947368502616882
+    },
+    "Music": {
+      "n": 1705,
+      "acc": 0.9436950087547302
+    },
+    "Other services and APIs": {
+      "n": 23106,
+      "acc": 0.780143678188324
+    },
+    "Search": {
+      "n": 1225,
+      "acc": 0.8963265419006348
+    },
+    "Social": {
+      "n": 5121,
+      "acc": 0.9142745733261108
+    },
+    "Streaming media": {
+      "n": 11712,
+      "acc": 0.6904029846191406
+    },
+    "Videoconferencing": {
+      "n": 260,
+      "acc": 0.7653846144676208
+    }
+  }
+}

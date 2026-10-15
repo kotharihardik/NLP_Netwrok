@@ -30,3 +30,7 @@ artifacts/real/*.padded*/
 
 # scratch notes to self, not part of the project
 temp.txt
+
+# private preparation files; keep local and out of the public repository
+COMMIT_PLAN.md
+INTERVIEW_PREP.md
