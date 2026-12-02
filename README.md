@@ -1,4 +1,4 @@
-# FlowPrism
+# NeuroFlow
 
 **Streaming, context-conditioned classification of encrypted network traffic —
 from packet timing and sizes alone, trained and evaluated only on real
